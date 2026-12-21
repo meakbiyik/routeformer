@@ -3,7 +3,7 @@ name = "Routeformer"
 version = "1.0.0"
 description = "Routeformer: Leveraging Driver Field-of-View for Multimodal Ego-Trajectory Prediction"
 authors = ["M. Eren Akbiyik, Nedko Savov"]
-license = "MIT"
+license = "LicenseRef-MITNC-1.0"
 packages = [
     {include = "routeformer"}
 ]
