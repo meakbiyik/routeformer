@@ -5,8 +5,11 @@
 [![Website](docs/imgs/badges/badge_project_page.svg)](https://meakbiyik.com/routeformer/)
 [![Paper](docs/imgs/badges/badge_pdf.svg)](https://arxiv.org/abs/2312.08558)
 [![Dataset](docs/imgs/badges/badge_dataset.svg)](https://huggingface.co/datasets/meakbiyik/GEM_gaze-assisted-ego-motion-in-driving)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 
 </div>
+
+[MITNC-1.0](LICENSE) applies only to Eren Akbiyik's solely authored contributions. Other contributors' work, coauthored work and separately licensed material remain under their prior terms. Earlier grants are unchanged.
 
 This repository will host the code and supplementary materials for our paper **"Leveraging Driver Field-of-View for Multimodal Ego-Trajectory Prediction"** accepted at ICLR 2025. It includes the implementation of our novel multimodal ego-trajectory prediction network, **Routeformer**, and the GEM dataset.
 
